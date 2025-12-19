@@ -1,0 +1,203 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mahes\\Downloads\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4E8223BC-AD4A-4115-8A02-C9E68BC226D7}|MarsImageDownloader\\MarsImageDownloader.csproj|c:\\users\\mahes\\downloads\\marsimagedownloader\\marsimagedownloader\\marsimagedownloader\\marsimagedownloader\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{4E8223BC-AD4A-4115-8A02-C9E68BC226D7}|MarsImageDownloader\\MarsImageDownloader.csproj|solutionrelative:marsimagedownloader\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E8223BC-AD4A-4115-8A02-C9E68BC226D7}|MarsImageDownloader\\MarsImageDownloader.csproj|c:\\users\\mahes\\downloads\\marsimagedownloader\\marsimagedownloader\\marsimagedownloader\\marsimagedownloader\\ai_notes.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{4E8223BC-AD4A-4115-8A02-C9E68BC226D7}|MarsImageDownloader\\MarsImageDownloader.csproj|solutionrelative:marsimagedownloader\\ai_notes.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E8223BC-AD4A-4115-8A02-C9E68BC226D7}|MarsImageDownloader\\MarsImageDownloader.csproj|c:\\users\\mahes\\downloads\\marsimagedownloader\\marsimagedownloader\\marsimagedownloader\\marsimagedownloader\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E8223BC-AD4A-4115-8A02-C9E68BC226D7}|MarsImageDownloader\\MarsImageDownloader.csproj|solutionrelative:marsimagedownloader\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E8223BC-AD4A-4115-8A02-C9E68BC226D7}|MarsImageDownloader\\MarsImageDownloader.csproj|c:\\users\\mahes\\downloads\\marsimagedownloader\\marsimagedownloader\\marsimagedownloader\\marsimagedownloader\\marsimagedownloader.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{4E8223BC-AD4A-4115-8A02-C9E68BC226D7}|MarsImageDownloader\\MarsImageDownloader.csproj|solutionrelative:marsimagedownloader\\marsimagedownloader.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E8223BC-AD4A-4115-8A02-C9E68BC226D7}|MarsImageDownloader\\MarsImageDownloader.csproj|c:\\users\\mahes\\downloads\\marsimagedownloader\\marsimagedownloader\\marsimagedownloader\\marsimagedownloader\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E8223BC-AD4A-4115-8A02-C9E68BC226D7}|MarsImageDownloader\\MarsImageDownloader.csproj|solutionrelative:marsimagedownloader\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E8223BC-AD4A-4115-8A02-C9E68BC226D7}|MarsImageDownloader\\MarsImageDownloader.csproj|c:\\users\\mahes\\downloads\\marsimagedownloader\\marsimagedownloader\\marsimagedownloader\\marsimagedownloader\\marsimagedownloader.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4E8223BC-AD4A-4115-8A02-C9E68BC226D7}|MarsImageDownloader\\MarsImageDownloader.csproj|solutionrelative:marsimagedownloader\\marsimagedownloader.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E8223BC-AD4A-4115-8A02-C9E68BC226D7}|MarsImageDownloader\\MarsImageDownloader.csproj|c:\\users\\mahes\\downloads\\marsimagedownloader\\marsimagedownloader\\marsimagedownloader\\marsimagedownloader\\dates.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4E8223BC-AD4A-4115-8A02-C9E68BC226D7}|MarsImageDownloader\\MarsImageDownloader.csproj|solutionrelative:marsimagedownloader\\dates.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E8223BC-AD4A-4115-8A02-C9E68BC226D7}|MarsImageDownloader\\MarsImageDownloader.csproj|c:\\users\\mahes\\downloads\\marsimagedownloader\\marsimagedownloader\\marsimagedownloader\\marsimagedownloader\\controllers\\marsroverphoto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E8223BC-AD4A-4115-8A02-C9E68BC226D7}|MarsImageDownloader\\MarsImageDownloader.csproj|solutionrelative:marsimagedownloader\\controllers\\marsroverphoto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\mahes\\Downloads\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\README.md",
+              "RelativeDocumentMoniker": "MarsImageDownloader\\README.md",
+              "ToolTip": "C:\\Users\\mahes\\Downloads\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\README.md",
+              "RelativeToolTip": "MarsImageDownloader\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-19T17:43:47.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AI_NOTES.md",
+              "DocumentMoniker": "C:\\Users\\mahes\\Downloads\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\AI_NOTES.md",
+              "RelativeDocumentMoniker": "MarsImageDownloader\\AI_NOTES.md",
+              "ToolTip": "C:\\Users\\mahes\\Downloads\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\AI_NOTES.md",
+              "RelativeToolTip": "MarsImageDownloader\\AI_NOTES.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-19T17:43:47.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MarsImageDownloader.csproj",
+              "DocumentMoniker": "C:\\Users\\mahes\\Downloads\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader.csproj",
+              "RelativeDocumentMoniker": "MarsImageDownloader\\MarsImageDownloader.csproj",
+              "ToolTip": "C:\\Users\\mahes\\Downloads\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader.csproj",
+              "RelativeToolTip": "MarsImageDownloader\\MarsImageDownloader.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-19T17:43:47.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.html",
+              "DocumentMoniker": "C:\\Users\\mahes\\Downloads\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\Index.html",
+              "RelativeDocumentMoniker": "MarsImageDownloader\\Index.html",
+              "ToolTip": "C:\\Users\\mahes\\Downloads\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\Index.html",
+              "RelativeToolTip": "MarsImageDownloader\\Index.html",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwEsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-19T17:43:48.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "dates.txt",
+              "DocumentMoniker": "C:\\Users\\mahes\\Downloads\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\dates.txt",
+              "RelativeDocumentMoniker": "MarsImageDownloader\\dates.txt",
+              "ToolTip": "C:\\Users\\mahes\\Downloads\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\dates.txt",
+              "RelativeToolTip": "MarsImageDownloader\\dates.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-19T17:43:48.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MarsImageDownloader.http",
+              "DocumentMoniker": "C:\\Users\\mahes\\Downloads\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader.http",
+              "RelativeDocumentMoniker": "MarsImageDownloader\\MarsImageDownloader.http",
+              "ToolTip": "C:\\Users\\mahes\\Downloads\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader.http",
+              "RelativeToolTip": "MarsImageDownloader\\MarsImageDownloader.http",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-19T17:43:48.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mahes\\Downloads\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\Program.cs",
+              "RelativeDocumentMoniker": "MarsImageDownloader\\Program.cs",
+              "ToolTip": "C:\\Users\\mahes\\Downloads\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\Program.cs",
+              "RelativeToolTip": "MarsImageDownloader\\Program.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAIwBoAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T17:43:48.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MarsRoverPhoto.cs",
+              "DocumentMoniker": "C:\\Users\\mahes\\Downloads\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\Controllers\\MarsRoverPhoto.cs",
+              "RelativeDocumentMoniker": "MarsImageDownloader\\Controllers\\MarsRoverPhoto.cs",
+              "ToolTip": "C:\\Users\\mahes\\Downloads\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\MarsImageDownloader\\Controllers\\MarsRoverPhoto.cs",
+              "RelativeToolTip": "MarsImageDownloader\\Controllers\\MarsRoverPhoto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEcAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T17:43:48.135Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
